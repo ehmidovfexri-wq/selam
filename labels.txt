@@ -1,0 +1,6 @@
+0 Guvercinler
+1 Serceler
+2 Aslan
+3 Kedi
+4 Köpek
+5 Panda Po
